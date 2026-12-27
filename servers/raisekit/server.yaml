@@ -1,0 +1,22 @@
+name: raisekit
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: crm
+  tags:
+    - crm
+    - fundraising
+    - investors
+    - remote
+about:
+  title: "RaiseKit: Find Investors"
+  description: Fundraising CRM for founders raising investment
+  icon: https://www.google.com/s2/favicons?domain=raisekit.co&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://raisekit.co/api/mcp
+oauth:
+  - provider: raisekit
+    secret: raisekit.personal_access_token
+    env: RAISEKIT_PERSONAL_ACCESS_TOKEN
